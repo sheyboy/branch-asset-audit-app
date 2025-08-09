@@ -1,0 +1,41 @@
+{
+  "name": "branch-asset-audit-app",
+  "version": "1.0.0",
+  "description": "A React-based application for conducting branch asset audits with photo uploads and progress tracking",
+  "main": "branch_asset_audit_react_app.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "react",
+    "audit",
+    "asset-management",
+    "photo-upload",
+    "indexeddb",
+    "branch-management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.16.0",
+    "lucide-react": "^0.292.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.1.0",
+    "vite": "^4.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/branch-asset-audit-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/branch-asset-audit-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/branch-asset-audit-app#readme"
+}
